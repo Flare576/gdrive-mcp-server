@@ -1,0 +1,31 @@
+{
+  "name": "@flare576/gdrive-mcp-server",
+  "version": "0.7.0",
+  "description": "MCP server for interacting with Google Drive (forked from modelcontextprotocol/servers-archived with OAuth auto-refresh fix)",
+  "license": "MIT",
+  "author": "Anthropic, PBC (https://anthropic.com)",
+  "homepage": "https://github.com/Flare576/gdrive-mcp-server",
+  "bugs": "https://github.com/Flare576/gdrive-mcp-server/issues",
+  "type": "module",
+  "bin": {
+    "mcp-server-gdrive": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc && shx chmod +x dist/*.js",
+    "prepare": "npm run build",
+    "watch": "tsc --watch"
+  },
+  "dependencies": {
+    "@google-cloud/local-auth": "^3.0.1",
+    "@modelcontextprotocol/sdk": "1.0.1",
+    "googleapis": "^144.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22",
+    "shx": "^0.3.4",
+    "typescript": "^5.6.2"
+  }
+}
